@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+.articol {
+    @apply grid gap-4 sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-4;
+}
+
+.dave {
+    @apply relative p-5 rounded-sm shadow-sm hover:shadow-xl transition-shadow bg-gray-300 m-2;
+}
+
+.dive {
+    @apply absolute top-2 left-2 text-white font-bold p-1 rounded-sm;
+}
